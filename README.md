@@ -5,7 +5,7 @@ A brief 2–3 sentence summary of what this dashboard analyzes (e.g., top stream
 
 ## Dashboard Preview
 ![Dashboard Overview](dashboard-overview.png)
-*(Make sure the image filename in brackets matches the exact name of the screenshot you uploaded)*
+
 
 ## Key Insights
 * **Top Artist/Track:** Mention your biggest finding from the data.
